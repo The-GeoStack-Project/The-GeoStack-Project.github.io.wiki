@@ -1,2 +1,2 @@
-GeoStack - Frequently Asked Questions
+**GeoStack - Frequently Asked Questions**
 
