@@ -20,5 +20,5 @@ This is the 'How-To' page for the project's [Issue Tracker] in case you want to 
 10. MSC - Miscellaneous: everything else you want to ask or comment on. Think about why your ticket doesn't fit the other label categories!
 
 **Overview of Team Labels**
-1.DUP - Duplicate: the project team re-labeled your new ticket as a duplicate because there is already an existing ticket for your subject. The web link to the existing ticket will be added to your ticket and then your ticket will be closed.
-2.NFX - No Fix: your report, request or other subject can not be fixed or will not be realized. The ticket is closed with the reason why.
+1. DUP - Duplicate: the project team re-labeled your new ticket as a duplicate because there is already an existing ticket for your subject. The web link to the existing ticket will be added to your ticket and then your ticket will be closed.
+2. NFX - No Fix: your report, request or other subject can not be fixed or will not be realized. The ticket is closed with the reason why.
