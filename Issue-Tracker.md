@@ -12,7 +12,7 @@ This is the 'How-To' page for the project's [Issue Tracker] in case you want to 
 2. FIX - Small error report: you have found something small in the software or documentation and request to fix it.
 3. DOC - Documentation: you have found something in the existing documentation to request improvement or have a contribution for that.
 4. PEP - Project Enhancement Proposal: you have a suggestion to improve something that exists or expand the project with something new.
-5. FAQ - Question: you have a question to ask. Any question! If we hear it often we even add the Q&A to the FAQ list.
+5. FAQ - Question: you have a general question to ask. Any question! We might even add the Q&A to the FAQ list.
 6. REL - Release: you have a question about a version or comment for a certain release.
 7. OSS - Open Source Software: you have a question about a software package used or not used in the GeoStack.
 8. DAT - Dataset: you have a question or comment on the datasets used or not used in the GeoStack.
