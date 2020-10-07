@@ -18,4 +18,5 @@ This is the 'How-To' page for the project's [Issue Tracker] in case you want to 
 7. DAT - Dataset: you have a question or comment on the datasets used or not used in the GeoStack.
 8. CON - Contact request: you want to have contact with one of the team members.
 9. MSC - Miscellaneous: everything else you want to ask or comment on. Think about why your ticket doesn't fit the other label categories!
+10.DUP - Duplicate: the project team re-labeled your new ticket as a duplicate because there is already an existing ticket for your subject. The web link to the existing ticket will be added to your ticket and then your ticket will be closed.
 
