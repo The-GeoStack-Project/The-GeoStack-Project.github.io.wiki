@@ -8,9 +8,9 @@ This is the 'How-To' page for the project's [Issue Tracker] in case you want to 
 3. Allow 5 - 10 work days to respond: the project team members do not monitor the issue tracker every day!
 
 **Overview Issue Labels**
-1. BUG - Software error report: you have found or suspect a software mistake and request to investigate and fix it.
-2. FIX - Small error report: you have found something small in the software or documentation and request to fix it.
-3. DOC - Documentation: you have found something in the existing documentation to request improvement or have a contribution for that.
+1. BUG - Report an actual or suspected software mistake to investigate and fix.
+2. FIX - Report something small in the software or documentation to fix. E.g. a typo, wrong web link etc.
+3. Documentation - Report an improvement suggestion or make a contribution for that.
 4. PEP - Project Enhancement Proposal: you have a suggestion to improve something that exists or expand the project with something new.
 5. FAQ - Question: you have a general question to ask. Any question! We might even add the Q&A to the FAQ list.
 6. REL - Release: you have a question about a version or comment for a certain release.
