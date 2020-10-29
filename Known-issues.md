@@ -15,6 +15,6 @@ In order to mitigate this error, the following flag was added to the cmake call 
 -DPostgreSQL_TYPE_INCLUDE_DIR=/usr/include/postgresql
 ```
 
-This flag makes sure that al versions of PGSQL are recognized then calling the cmake command. This will also mitigate any similar problems when a newer version of PGSQL is released
+This extra flag makes sure that all versions of PGSQL are included and recognized when calling the cmake command. This will also mitigate any similar problems when a newer version of PGSQL is released
 
 
