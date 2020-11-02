@@ -1,5 +1,7 @@
 **GeoStack - Known issues**
 
+## Known issues release 1.0.0
+
 ### 20201029Th: The release of PGSQL v13 breaks OSM2PGSQL installation!
 
 As of 29-10-2020 PostgreSQL version 13 was released. The newer version of PostgreSQL is not recognized when running "cmake" to build the  OSM2PGSQL files. The following error occurs when running installation script 7: "7-middleware-software-Tileserver.sh" or when running the "cmake" command described on page 109 in the cookbook: "Creating the GeoStack Course VM":
