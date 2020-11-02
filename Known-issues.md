@@ -3,7 +3,9 @@
 ## Known issues release 1.0.0
 
 ### 20201102Mo: Advised Ubuntu Version (Ubuntu LTS 20.04)!
-In the manuals related to installing an Ubuntu Virtual Machine we mentioned that the GeoStack was created using Ubuntu 18.04. The reason this version was still mentioned is because when The GeoStack Project was released, Ubuntu 20.04 was not stable yet. As of 01-11-2020 it's recommended to use Ubuntu 20.04 instead of 18.04! The general advise is to use the Ubuntu LTS (Long Term Support) versions, which at this point is Ubuntu LTS 20.4.  
+In the manuals related to installing an Ubuntu Virtual Machine we mentioned that the GeoStack was created using Ubuntu 18.04. The reason this version was still mentioned is because when The GeoStack Project was released, Ubuntu 20.04 was not stable yet. 
+
+As of 01-11-2020 it's recommended to use Ubuntu 20.04 instead of 18.04! The general advise is to use the Ubuntu LTS (Long Term Support) versions, which at this point is Ubuntu LTS 20.4.  
 
 Also, Ubuntu 20.10 is also not stable yet! We are going to test whether the GeoStack Project also runs on this version. We will let you know once the test is completed. 
 
