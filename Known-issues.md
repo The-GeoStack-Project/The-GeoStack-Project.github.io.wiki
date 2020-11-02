@@ -2,12 +2,18 @@
 
 ## Known issues release 1.0.0
 
+### 20201102Mo: Advised Ubuntu Version!
+In the manuals related to installing an Ubuntu Virtual Machine we mentioned that the GeoStack was created using Ubuntu 18.04. The reason this version was still mentioned is because when The GeoStack Project was released, Ubuntu 20.04 was not stable yet. As of 01-11-2020 it's recommended to use Ubuntu 20.04 instead of 18.04!
+
+Also, Ubuntu 20.10 is also not stable yet! We are going to test whether the GeoStack Project also runs on this version. We will let you know once the test is completed. 
+
 ### 20201102Mo: Choose English when installing a new Ubuntu Virtual Machine!
 When installing a new Ubuntu Virtual Machine choosing the English language is compulsory. If you choose another language the automatic installation scripts will fail because e.g. your Desktop folder will have a different name than expected in the scripts. 
 
 If you want to use your own language you should change the installation scripts to contain the folder names of the language which you want to use! 
 
 ### 20201029Th: The release of PGSQL v13 breaks OSM2PGSQL installation!
+This issue has already been fixed in the main branch of version 1.0.0!
 
 As of 29-10-2020 PostgreSQL version 13 was released. The newer version of PostgreSQL is not recognized when running "cmake" to build the  OSM2PGSQL files. The following error occurs when running installation script 7: "7-middleware-software-Tileserver.sh" or when running the "cmake" command described on page 109 in the cookbook: "Creating the GeoStack Course VM":
 ```
