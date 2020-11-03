@@ -2,6 +2,16 @@
 
 ## Known issues release 1.0.0
 
+
+
+### 20201103Tu: Ubuntu version 20.10 breaks MongoDB Installation!
+As of 03-11-2020 Mongodb was dropped from Debian and Ubuntu after 20.04. The upstream project changed their license, and it is no longer compatible with Debian or Ubuntu.
+
+Source: [Dropped support of MongoDB in Debian / Ubuntu.](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=915537#15)
+
+In order to mitigate this issue, a MongoDB Docker container is created during the installation process of the GeoStack in Ubuntu 20.10. 
+
+
 ### 20201103Tu: Ubuntu version 20.10 breaks Atom installation!
 As of 03-11-2020 installing Atom on Ubuntu V20.10 breaks the Atom installation. This is because the package "gvfs-bin" was deprecated. This package is required by the current non-beta Atom version.
 
