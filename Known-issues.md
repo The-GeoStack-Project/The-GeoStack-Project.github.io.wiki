@@ -2,8 +2,20 @@
 
 ## Known issues release 1.0.0
 
+### 20201103Tu: Ubuntu version 20.10 breaks Atom installation!
+As of 03-11-2020 installing Atom on Ubuntu V20.10 breaks the Atom installation. This is because the package "gvfs-bin" was deprecated. This package is required by the current non-beta atom version.
+
+This issue can be mitigated by changing installation the line related to installing Atom in installation script 1: "1-pre-reboot.sh" from the following: 
+```
+sudo apt-get update && sudo apt-get install atom
+```
+to: 
+```
+sudo apt-get update && sudo apt-get install atom-beta
+```
+
 ### 20201102Mo: Advised Ubuntu Version (Ubuntu LTS 20.04)!
-As of 01-11-2020 it's recommended to use Ubuntu 20.04 instead of 18.04! The general advise is to use the Ubuntu LTS (Long Term Support) versions, which at this point is Ubuntu LTS 20.04.  
+As of 02-11-2020 it's recommended to use Ubuntu 20.04 instead of 18.04! The general advise is to use the Ubuntu LTS (Long Term Support) versions, which at this point is Ubuntu LTS 20.04.  
 
 In the manuals related to installing an Ubuntu Virtual Machine we mentioned that the GeoStack was created using Ubuntu 18.04. The reason this version was still mentioned is because when The GeoStack Project was released, Ubuntu 20.04 was not stable yet. 
 
