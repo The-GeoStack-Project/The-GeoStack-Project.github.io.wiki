@@ -3,7 +3,9 @@
 ## Known issues release 1.0.0
 
 ### 20201103Tu: Ubuntu version 20.10 breaks Atom installation!
-As of 03-11-2020 installing Atom on Ubuntu V20.10 breaks the Atom installation. This is because the package "gvfs-bin" was deprecated. This package is required by the current non-beta atom version.
+As of 03-11-2020 installing Atom on Ubuntu V20.10 breaks the Atom installation. This is because the package "gvfs-bin" was deprecated. This package is required by the current non-beta Atom version.
+
+The "gvfs-bin" package contains deprecated command-line tools such as gvfs-copy and gvfs-rename. The issue is mitigated in the Atom-Beta version.
 
 This issue can be mitigated by changing installation the line related to installing Atom in installation script 1: "1-pre-reboot.sh" from the following: 
 ```
