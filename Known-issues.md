@@ -2,10 +2,18 @@
 
 ## Known issues release 1.0.0
 
+### 20210320Sat: Ubuntu version 20.10 breaks MongoDB Installation!
+As of 01-03-2021, the PDOK website which is used in section 5.7.3.2: "Downloading DSM or DTM files" in the GeoStack Course cookbook, does not work in Firefox browsers.
 
+In order to mitigate this issue, download the DEM files using a Chrome browser and copy the DEM file to your Virtual Machine using the shared folder. 
+
+### 20210320Sat: PGAdmin4 not found in installation scripts!
+As of 01-03-2021, the error "package 'pgadmin4' has no installation candidate", is thrown when running the automatic installation script 4:"4-backend-software.sh". 
+
+Due to the seriousness of the issue, a hotfix has been added to the script on 19-03-2021.
 
 ### 20201103Tu: Ubuntu version 20.10 breaks MongoDB Installation!
-As of 03-11-2020 Mongodb was dropped from Debian and Ubuntu after 20.04. The upstream project changed their license, and it is no longer compatible with Debian or Ubuntu.
+As of 03-11-2020, Mongodb was dropped from Debian and Ubuntu after 20.04. The upstream project changed its license, and it is no longer compatible with Debian or Ubuntu.
 
 Source: [Dropped support of MongoDB in Debian / Ubuntu.](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=915537#15)
 
@@ -27,9 +35,9 @@ sudo apt-get update && sudo apt-get install atom-beta
 ```
 
 ### 20201102Mo: Advised Ubuntu Version (Ubuntu LTS 20.04)!
-As of 02-11-2020 it's recommended to use Ubuntu 20.04 instead of 18.04! The general advise is to use the Ubuntu LTS (Long Term Support) versions, which at this point is Ubuntu LTS 20.04.  
+As of 02-11-2020, it's recommended to use Ubuntu 20.04 instead of 18.04! The general advice is to use the Ubuntu LTS (Long Term Support) versions, which at this point is Ubuntu LTS 20.04.  
 
-In the manuals related to installing an Ubuntu Virtual Machine we mentioned that the GeoStack was created using Ubuntu 18.04. The reason this version was still mentioned is because when The GeoStack Project was released, Ubuntu 20.04 was not stable yet. 
+In the manuals related to installing an Ubuntu Virtual Machine we mentioned that the GeoStack was created using Ubuntu 18.04. The reason this version was still mentioned is that when The GeoStack Project was released, Ubuntu 20.04 was not stable yet. 
 
 Also, Ubuntu 20.10 is also not stable yet! We are going to test whether the GeoStack Project also runs on this version. We will let you know once the test is completed. 
 
