@@ -10,7 +10,7 @@ In order to mitigate this issue, download the DEM files using a Chrome browser a
 ### 20210320Sat: PGAdmin4 not found in installation scripts!
 As of 01-03-2021, the error "package 'pgadmin4' has no installation candidate", is thrown when running the automatic installation script 4:"4-backend-software.sh". 
 
-Due to the seriousness of the issue (in relation to the GeoStack Course), a hotfix has been added to the installation script on 19-03-2021.
+Due to the seriousness of the issue (in relation to the GeoStack Course), a hotfix was added to the installation script on 19-03-2021 in the following [commit](https://github.com/The-GeoStack-Project/GeoStack-Course/commit/3885defc60e5bb3a230473236d1f9d1ce995c93a).
 
 ### 20201103Tu: Ubuntu version 20.10 breaks MongoDB Installation!
 As of 03-11-2020, Mongodb was dropped from Debian and Ubuntu after 20.04. The upstream project changed its license, and it is no longer compatible with Debian or Ubuntu.
