@@ -2,7 +2,7 @@
 
 ## Known issues release 1.0.0
 
-### 20210320Sat: Ubuntu version 20.10 breaks MongoDB Installation!
+### 20210320Sat: Mapviewer on PDOK.nl not displaying in Firefox browsers!
 As of 01-03-2021, the PDOK website which is used in section 5.7.3.2: "Downloading DSM or DTM files" in the GeoStack Course cookbook, does not work in Firefox browsers.
 
 In order to mitigate this issue, download the DEM files using a Chrome browser and copy the DEM file to your Virtual Machine using the shared folder. 
