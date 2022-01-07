@@ -8,7 +8,7 @@
 
 
 ### 20220104Fr: Learning tip - An Awesome Roadmap for Geospatial DevOps!
-- We recently found an awesome article about a application roadmap used for learning Backend, Middleware and Frontend Geospatial Programming. This roadmap was published by [Tek Kshetri & Emmanuel Jolaiya](https://www.gislounge.com/author/gis-contributor/) on the well known Geospatial Information Website [GISLounge](https://www.gislounge.com/open-source-web-gis-development-roadmap/). 
+- We recently found an awesome article about an application roadmap used for learning Backend, Middleware and Frontend Geospatial Programming. This roadmap was published by [Tek Kshetri & Emmanuel Jolaiya](https://www.gislounge.com/author/gis-contributor/) on the well known Geospatial Information Website [GISLounge](https://www.gislounge.com/open-source-web-gis-development-roadmap/). 
 
 
 ### 20220103Fr: Problem when downloading Crane Datasets from Movebank.org.
