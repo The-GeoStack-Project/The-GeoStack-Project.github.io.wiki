@@ -1,5 +1,8 @@
 **GeoStack - News**
 
+20220107Fr: Problem when downloading Crane Datasets from Movebank.org 
+- Since Wednesday 02-11-2021, the Crane Datasets can't be downloaded from the datasource called "Movebank". We are aware of this problem and are currently working on an alternative. Thank you all for the patience and we will keep you all posted!  
+
 20201104We: The GeoStack Project Workshop has been tested on Ubuntu 20.10!
 - As of Wednesday 04-11-2020, The GeoStack Workshop has been tested on Ubuntu 20.10! Besides a few minor errors during the installation process, the workshop works on Ubuntu 20.10. The installation issues (described on the wiki page: "Known issues") will be mitigated in version 1.0.0 of The GeoStack Project. For now it's advised to still use Ubuntu LTS 20.04!
 
