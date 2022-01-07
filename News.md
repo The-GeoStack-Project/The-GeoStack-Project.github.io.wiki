@@ -10,10 +10,6 @@
 ### 20220104Tu: Learning tip - An Awesome Roadmap for Geospatial DevOps!
 - We recently found an awesome article about an application [roadmap](https://www.gislounge.com/open-source-web-gis-development-roadmap/) used for learning Backend, Middleware and Frontend Geospatial Programming. This [roadmap](https://www.gislounge.com/open-source-web-gis-development-roadmap/) was published by Tek Kshetri & Emmanuel Jolaiya on the well known Geospatial Information Website [GISLounge](https://www.gislounge.com/). 
 
-
-### 20220103Mo: Problem when downloading Crane Datasets from Movebank.org.
-- Since Wednesday 02-11-2021, the Crane Datasets can't be downloaded from the datasource called ["Movebank.org"](https://www.movebank.org/cms/webapp?gwt_fragment=page=search_map). We are aware of this problem and are currently working on an alternative. Thank you all for the patience and we will keep you all posted!  
-
 ### 20201104We: The GeoStack Project Workshop has been tested on Ubuntu 20.10!
 - As of Wednesday 04-11-2020, The GeoStack Workshop has been tested on Ubuntu 20.10! Besides a few minor errors during the installation process, the workshop works on Ubuntu 20.10. The installation issues (described on the wiki page: "Known issues") will be mitigated in version 1.0.0 of The GeoStack Project. For now it's advised to still use Ubuntu LTS 20.04!
 
