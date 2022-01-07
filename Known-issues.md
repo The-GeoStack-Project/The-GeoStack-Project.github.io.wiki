@@ -3,10 +3,10 @@
 ## Known issues release 1.0.0
 
 ### 20220103Mo: Problem when downloading Crane Datasets from Movebank.org.
-Since Wednesday 02-11-2021, the Crane Datasets can't be downloaded from the datasource called ["Movebank.org"](https://www.movebank.org/cms/webapp?gwt_fragment=page=search_map). We are aware of this problem and are currently working on an alternative. Thank you all for the patience and we will keep you all posted!  
+- Since Wednesday 02-11-2021, the Crane Datasets can't be downloaded from the datasource called ["Movebank.org"](https://www.movebank.org/cms/webapp?gwt_fragment=page=search_map). We are aware of this problem and are currently working on an alternative. Thank you all for the patience and we will keep you all posted!  
 
 ### 20210320Sat: Mapviewer on PDOK.nl not displaying in Firefox browsers!
-As of 01-03-2021, it's possible that the PDOK website, used in section 5.7.3.2: "Downloading DSM or DTM files" in the GeoStack Course cookbook, does not work in Firefox browsers. If this is the case you can mitigate this issue by downloading the DEM files using a Chrome browser and then copy the DEM file into your Virtual Machine using the shared folder 'TGP'. 
+- As of 01-03-2021, it's possible that the PDOK website, used in section 5.7.3.2: "Downloading DSM or DTM files" in the GeoStack Course cookbook, does not work in Firefox browsers. If this is the case you can mitigate this issue by downloading the DEM files using a Chrome browser and then copy the DEM file into your Virtual Machine using the shared folder 'TGP'. 
 
 ### 20210320Sat: PGAdmin4 not found in installation scripts!
 As of 01-03-2021, the error "package 'pgadmin4' has no installation candidate", is thrown when running the automatic installation script 4:"4-backend-software.sh". 
