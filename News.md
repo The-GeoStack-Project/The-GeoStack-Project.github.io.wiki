@@ -1,6 +1,6 @@
 **GeoStack - News**
 
-20220107Fr: The GeoStack Project Referenced by a 'Top Writer' on the famous learning platform 'Medium'
+20220107Fri: The GeoStack Project Referenced by a 'Top Writer' on the famous learning platform 'Medium'
 - On Tuesday 04-01-2022, The GeoStack Project was referenced as one of the best Opensource geographical software stack courses. This was done by a writer called [Abdishakur](https://shakasom.medium.com/), who is one of Medium's top writers. He describes The GeoStack project as "...the most detailed and hands-on resource I came across. It has manuals and video tutorials and can help you be a well-versed Geospatial developer". The full article can be found by clicking on the following link: [3 New Resources for your Frond-End Geospatial Learning in 2022](https://medium.com/spatial-data-science/3-new-resources-for-your-frond-end-geospatial-learning-in-2022-7725890e0a51).      
 
 20220107Fri: Problem when downloading Crane Datasets from [Movebank.org](https://www.movebank.org/cms/webapp?gwt_fragment=page=search_map)
