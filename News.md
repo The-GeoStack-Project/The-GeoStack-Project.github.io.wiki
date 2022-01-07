@@ -11,7 +11,7 @@
 We recently found an awesome article about a application roadmap used for learning Backend, Middleware and Frontend Geospatial Programming. This roadmap was published by [Tek Kshetri & Emmanuel Jolaiya](https://www.gislounge.com/author/gis-contributor/) on the well known Geospatial Information Website [GISLounge](https://www.gislounge.com/open-source-web-gis-development-roadmap/). 
 
 
-### 20220103Fri: Problem when downloading Crane Datasets from Movebank.org.
+### 20220103Fr: Problem when downloading Crane Datasets from Movebank.org.
 - Since Wednesday 02-11-2021, the Crane Datasets can't be downloaded from the datasource called ["Movebank.org"](https://www.movebank.org/cms/webapp?gwt_fragment=page=search_map). We are aware of this problem and are currently working on an alternative. Thank you all for the patience and we will keep you all posted!  
 
 ### 20201104We: The GeoStack Project Workshop has been tested on Ubuntu 20.10!
