@@ -1,6 +1,6 @@
 **GeoStack - News**
 
-20220107Fri: Problem when downloading Crane Datasets from Movebank.org 
+20220107Fri: Problem when downloading Crane Datasets from [Movebank.org](https://www.movebank.org/cms/webapp?gwt_fragment=page=search_map)
 - Since Wednesday 02-11-2021, the Crane Datasets can't be downloaded from the datasource called "Movebank". We are aware of this problem and are currently working on an alternative. Thank you all for the patience and we will keep you all posted!  
 
 20201104We: The GeoStack Project Workshop has been tested on Ubuntu 20.10!
