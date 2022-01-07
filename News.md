@@ -1,7 +1,7 @@
 **GeoStack - News**
 
 20220107Fri: The GeoStack Project is being extended with an whole new cookbook!
-We from The GeoStack Project have great news! In a few months we hope to publish an extension of The GeoStack Project. This will include a new cookbook in which you will learn how to use PosgreSQL + PostGIS, Mapproxy, Django, GeoDjango and Leaflet in order to create an advanced geographical software stack. 
+- We from The GeoStack Project have great news! In a few months we hope to publish an extension of The GeoStack Project. This will include a new cookbook in which you will learn how to use PosgreSQL + PostGIS, Mapproxy, Django, GeoDjango and Leaflet in order to create an advanced geographical software stack. 
 
 The new cookbook includes an automatic ETL (Extract Transform and Load) process, automatic Geofencing and alert generation and extensive capabilities surrounding spatial analysis!
 
