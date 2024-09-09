@@ -1,7 +1,7 @@
 **GeoStack - News**
 
-### 20220107Fr: The GeoStack Project is being extended with a new cookbook!
-- We from The GeoStack Project have great news! In a few months we hope to publish an extension of The GeoStack Project. This will include a new 200+ page cookbook in which you will learn how to use PosgreSQL + PostGIS, Mapproxy, Django, GeoDjango and Leaflet in order to create an advanced geographical software stack. The new cookbook includes an automatic ETL (Extract, Transform and Load) process, automatic Geofencing and alert generation and extensive capabilities for geographical area selection and these areas can be drawn by the user himself!
+### 20240909Mo: Datasets of Swedish Cranes and Crane Lita added to Course-Datasets.
+-  Be aware there is now a Workshop-Dataset folder added to the GeoStack-Workshop repository because some of the datasets required for the tutorials in the Workshop Cookbook can not be downloaded online anymore. [Datasets of Swedish Cranes and Crane Lita](https://github.com/The-GeoStack-Project/GeoStack-Course/tree/master/Course-Datasets)
 
 ### 20220104Tu: The GeoStack Project Referenced by a 'Top Writer' on the Famous Learning Platform 'Medium'!
 - On Tuesday 04-01-2022, The GeoStack Project was referenced as one of the best Opensource Geographical Software Stack Courses. This was done by a writer called [Abdishakur](https://shakasom.medium.com/), who is one of Medium's top writers. He describes The GeoStack Project as "...the most detailed and hands-on resource I came across. It has manuals and video tutorials and can help you be a well-versed Geospatial developer". The full article can be found by clicking on the following link: [3 New Resources for your Frond-End Geospatial Learning in 2022](https://medium.com/spatial-data-science/3-new-resources-for-your-frond-end-geospatial-learning-in-2022-7725890e0a51).      
