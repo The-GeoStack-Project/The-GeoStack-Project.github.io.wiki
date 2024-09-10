@@ -2,7 +2,7 @@
 
 ### 20240909Mo: Datasets of Swedish Cranes and Crane Lita added to Course-Datasets.
 -  Be aware there is now a Workshop-Dataset folder added to the GeoStack-Workshop repository because some of the datasets required for the tutorials in the Workshop Cookbook can not be downloaded online anymore. 
-Instead they are donwloadable from the Course-Datasets in the following link: [Datasets of Swedish Cranes and Crane Lita](https://github.com/The-GeoStack-Project/GeoStack-Workshop/tree/master/Workshop-Datasets)
+Instead they are downloadable from the Course-Datasets in the GeoStack-Workshop at the following link: [Datasets of Swedish Cranes and Crane Lita](https://github.com/The-GeoStack-Project/GeoStack-Workshop/tree/master/Workshop-Datasets)
 
 ### 20220104Tu: The GeoStack Project Referenced by a 'Top Writer' on the Famous Learning Platform 'Medium'!
 - On Tuesday 04-01-2022, The GeoStack Project was referenced as one of the best Opensource Geographical Software Stack Courses. This was done by a writer called [Abdishakur](https://shakasom.medium.com/), who is one of Medium's top writers. He describes The GeoStack Project as "...the most detailed and hands-on resource I came across. It has manuals and video tutorials and can help you be a well-versed Geospatial developer". The full article can be found by clicking on the following link: [3 New Resources for your Frond-End Geospatial Learning in 2022](https://medium.com/spatial-data-science/3-new-resources-for-your-frond-end-geospatial-learning-in-2022-7725890e0a51).      
